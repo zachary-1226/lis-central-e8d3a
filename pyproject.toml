@@ -1,0 +1,15 @@
+[project]
+name = "lis-central"
+version = "1.0.0"
+description = "A secure, local Laboratory Information System (LIS)."
+authors = [
+    { name = "Zachary" }
+]
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+script-files = ["lis_manager.py"]
+
+[scripts]
+start = "python lis_manager.py runserver"
